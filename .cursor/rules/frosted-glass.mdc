@@ -1,0 +1,27 @@
+---
+globs: meme-generator/**/*.html, meme-generator/**/*.css, meme-generator/**/*.js
+alwaysApply: false
+---
+
+Design style:
+Use a soft glassmorphism-inspired UI. Panels, cards, buttons, and input boxes should feel light, semi-transparent, and slightly blurred, like frosted glass.
+
+Use:
+- translucent white or muted neutral backgrounds
+- subtle backdrop blur
+- thin 1px borders
+- soft, minimal shadows
+- rounded corners
+- muted, low-saturation colors
+- clean spacing and airy layout
+
+Avoid:
+- gradients
+- neon colors
+- high-saturation colors
+- thick borders
+- heavy shadows
+- overly glossy or plastic-looking effects
+- cluttered layouts
+
+The overall feeling should be calm, soft, modern, lightweight, and elegant.
