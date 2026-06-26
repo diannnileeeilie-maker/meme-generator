@@ -21,5 +21,13 @@ npm-debug.log*
 # Dependencies (if added later)
 node_modules/
 
+# Local Node toolchain (downloaded into workspace)
+/.toolchain/
+
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+
 # Duplicate source images — app uses meme-generator/asset/
 /asset/
