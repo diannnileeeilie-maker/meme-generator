@@ -31,3 +31,4 @@ next-env.d.ts
 
 # Duplicate source images — app uses meme-generator/asset/
 /asset/
+.vercel
